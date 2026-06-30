@@ -1,0 +1,22 @@
+{
+    "project": "QA Automation Challenge",
+    "version": "1.0.0",
+    "author": "QA Team",
+    "settings": {
+        "browser": "chrome",
+        "timeout": 30,
+        "headless": false
+    },
+    "users": [
+        {
+            "id": 1,
+            "name": "Alice Silva",
+            "role": "admin"
+        },
+        {
+            "id": 2,
+            "name": "Bob Santos",
+            "role": "user"
+        }
+    ]
+}
